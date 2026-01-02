@@ -1,0 +1,31 @@
+body {
+  background: #0b0b0f;
+  height: 100vh;
+  display: grid;
+  place-items: center;
+  font-family: 'Segoe UI', monospace;
+}
+
+.typewriter {
+  color: #00f0ff;
+  font-size: 32px;
+  white-space: nowrap;
+  overflow: hidden;
+  border-right: 3px solid #00f0ff;
+  width: 0;
+  animation: typing 3s steps(20) forwards,
+             blink 0.7s infinite;
+}
+.delay1 { animation-delay: 0s; }
+.delay2 { animation-delay: 3.5s; }
+.delay3 { animation-delay: 7s; }
+/* typing animation */
+@keyframes typing {
+  from { width: 0; }
+  to { width: 370px; }
+}
+
+/* cursor blink */
+@keyframes blink {
+  50% { border-color: transparent; }
+}
